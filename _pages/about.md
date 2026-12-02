@@ -28,7 +28,7 @@ Updates
 
 {% assign pinned_updates = site.data.updates | where: "pinned", true %}
 {% for update in pinned_updates %}
-📌 **Pinned** · {{ update.date }}<br>
+📌 **Pinned** {{ update.date }}<br>
 {{ update.content }}
 {: .notice--primary .pinned-update}
 
