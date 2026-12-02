@@ -1,3 +1,24 @@
+- title: "LLM Facilitation of Group Decision-Making"
+  url: "https://arxiv.org/abs/2611.19652"
+  authors: "Córdova, J., Chiang, C.-W., **Schirmer, M.,** Yin, M., & Horvát, E.-Á."
+  year: 2026
+  venue: "*arXiv Preprint*."
+  featured: true
+
+- title: "Evaluating Open-Source LLMs for Text Summarization and Named Entity Recognition in Long, Unstructured Text"
+  url: "https://aclanthology.org/2026.nlp4dh-1.35/"
+  authors: "Kister, P., & **Schirmer, M.**"
+  year: 2026
+  venue: "*Proceedings of the 6th International Conference on Natural Language Processing for the Digital Humanities (NLP4DH 2026)*, 390–410."
+  featured: false
+
+- title: "Criminal Career Trajectories"
+  url: "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=12157"
+  authors: "Kirchmaier, T., Matter, D., & **Schirmer, M.**"
+  year: 2026
+  venue: "*CEP Discussion Paper No. 2168*. Centre for Economic Performance, London School of Economics."
+  featured: false
+
 - title: "Just Another Hour on TikTok: Reverse-Engineering Unique Identifiers to Obtain a Complete Slice of TikTok"
   url: "https://journalqd.org/article/view/9514"
   authors: "Steel, B., **Schirmer, M.,** Ruths, D., & Pfeffer, J."
