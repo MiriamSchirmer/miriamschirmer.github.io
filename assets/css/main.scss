@@ -39,3 +39,7 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* Pinned update box on the homepage: same text size as the rest of the page */
+.page__content p.pinned-update {
+  font-size: 1em !important;
+}

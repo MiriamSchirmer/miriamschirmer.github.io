@@ -1,4 +1,24 @@
 - authors: "Schirmer, M."
+  date: "2026, October"
+  title: "When Platform Data and Experiments Disagree: Measuring the Effects of Hostile Science Communication"
+  venue: "**Annual Conference of the Methods Division of the German Communication Association (DGPuK)**, GESIS, Cologne, Germany"
+
+- authors: "Kister, P., & Schirmer, M."
+  date: "2026, September"
+  title: "Evaluating Open-Source LLMs for Text Summarization and Named Entity Recognition in Long, Unstructured Text"
+  venue: "**KONVENS 2026**, Hamburg, Germany"
+
+- authors: "Schirmer, M."
+  date: "2026, September"
+  title: "How Hostile Tone Shapes Science Communication"
+  venue: "**International Conference on Social Computing (ICSC)**, Nuffield College, **University of Oxford**"
+
+- authors: "Schirmer, M."
+  date: "2025, December"
+  title: "Hostility Against Scientists"
+  venue: "**MIT Polarization Workshop**, **Massachusetts Institute of Technology**, Cambridge, MA"
+
+- authors: "Schirmer, M."
   date: "2025, November"
   title: "Natural Language Processing for Trauma Detection"
   venue: "**Human Rights Center, UC Berkeley**"
@@ -33,7 +53,12 @@
   title: "Natural Language Processing for Violence Research"
   venue: "Computational Social Science Seminar, School of Information, **University of Michigan**"
 
-- authors: "Schirmer, M., Pfeffer, J., & Kirchmair, T."
+- authors: "Giovannini, L., & Schirmer, M."
+  date: "2023, December"
+  title: "The Courtroom as Stage: Exploring the Performative Dimension of Genocide Trials"
+  venue: "**Cultural Data Analytics Conference**, Tallinn, Estonia"
+
+- authors: "Schirmer, M., Pfeffer, J., & Kirchmaier, T."
   date: "2023, September"
   title: "Analyzing and Visualizing Criminal Career Trajectories"
   venue: "**European Conference on Social Networks (EUSN)**, Ljubljana, Slovenia"

@@ -29,7 +29,7 @@ Updates
 {% assign pinned_updates = site.data.updates | where: "pinned", true %}
 {% for update in pinned_updates %}
 📌 {{ update.content }}
-{: .notice--primary}
+{: .notice--primary .pinned-update}
 
 {% endfor %}
 {% assign recent_updates = site.data.updates | where_exp: "u", "u.pinned != true" %}
