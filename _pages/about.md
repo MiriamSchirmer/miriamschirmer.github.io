@@ -12,9 +12,9 @@ I'm an Assistant Professor (Juniorprofessorin) at University of Konstanz.
 I develop computational approaches to analyze harmful content online, such as **violent language or abusive behavior**. I analyze large-scale text data with **Natural Language Processing (NLP)**, identify patterns, and combine these with **experimental studies** to see how we can connect results from language models with real-world behavior. 
 
 My current projects focus on: 
-- validating online harm detection with psychological assessment (for instance, if we detect hate speech, do people actually feel bad when they read it?)
-- understanding how people perceive and react to online attacks on scientists
-- tracking how hate speech moves from fringe to more mainstream communities
+- **validating algorithmic harm detection with psychological assessment** (for instance, if we detect hate speech, do people actually feel bad when they read it?)
+- understanding how people perceive and react to online **attacks on scientists**
+- tracking **how hate speech moves** from fringe to more mainstream communities
 - child safety on TikTok and AI companions for children and adolescents
 
 
