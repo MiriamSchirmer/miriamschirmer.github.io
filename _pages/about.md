@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 <br>
-I'm an Assistant Professor (Juniorprofessorin) at University of Konstanz.
+I'm an Assistant Professor (Juniorprofessorin) at [University of Konstanz](https://www.polver.uni-konstanz.de/ag-social-computing/).
 
 In my lab, we develop computational approaches to analyze harmful content online, such as **violent language or abusive behavior**. I analyze large-scale text data with **Natural Language Processing (NLP)**, identify patterns, and combine these with **experimental studies** to see how we can connect results from language models with real-world behavior. 
 
