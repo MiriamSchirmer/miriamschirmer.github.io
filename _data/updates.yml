@@ -36,6 +36,7 @@
   content: "🎯 I'll be attending the second part of the [GSO Acacemic Leadership Academy](https://gsonet.org/funding-programs/leadership-academy/?lang=en) in Heidelberg. Looking forward to reconnecting with everyone!"
 
 - date: "Aug, 2025"
+  pinned: true   # also shown in a highlighted box at the top of the homepage
   content: "🎉 My **Junior Research Group** on **online hate** is funded by the [Baden-Württemberg Stiftung](https://www.bwstiftung.de/) with **€1.35M**. We are building a team at the University of Konstanz to study how online hate spreads, how to measure it, and how to counter it. Interested in joining? Get in touch!"
 
 - date: "Aug 1, 2025"

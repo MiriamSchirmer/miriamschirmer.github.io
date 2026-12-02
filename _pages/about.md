@@ -26,7 +26,14 @@ I have been a visiting researcher at **University of Michigan**, **University of
 Updates
 ------
 
-{% for update in site.data.updates limit:5 %}
+{% assign pinned_updates = site.data.updates | where: "pinned", true %}
+{% for update in pinned_updates %}
+📌 {{ update.content }}
+{: .notice--primary}
+
+{% endfor %}
+{% assign recent_updates = site.data.updates | where_exp: "u", "u.pinned != true" %}
+{% for update in recent_updates limit:5 %}
 {{ update.date }}<br>
 {{ update.content }}
 
