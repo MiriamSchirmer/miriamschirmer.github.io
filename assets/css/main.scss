@@ -41,5 +41,6 @@
 @import "print";
 /* Pinned update box on the homepage: same text size as the rest of the page */
 .page__content p.pinned-update {
-  font-size: 1em !important;
+  font: inherit !important;        /* same font family, size, weight and line height as the rest */
+  color: inherit;
 }
