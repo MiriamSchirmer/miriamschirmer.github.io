@@ -1,3 +1,16 @@
+
+- date: "Nov, 2026"
+  content: "👋 Welcome, Pauline! **Pauline Kister** joins the lab as a PhD student to work on how we can track hate speech."
+
+- date: "Nov, 2026"
+  content: "📄 New [preprint](https://arxiv.org/abs/2611.19652) on **LLM Facilitation of Group Decision-Making**, with José Córdova, Chun-Wei Chiang, Ming Yin, and Ágnes Horvát."
+
+- date: "Sep, 2026"
+  content: "🎤 September was conference month: I presented my recent work on **hostility against scientists** at the [International Conference on Social Computing (ICSC 2026)](https://icsc-conf.github.io/2026/index.html) at Nuffield College, **University of Oxford**, and at the [DGPuK Methods Division Conference](https://www.gesis.org/forschung/projekte-und-austausch/tagungen-und-konferenzen/gesis-tagungen/dgpuk-methodentagung) at **GESIS** in Cologne. At [KONVENS 2026](https://konvens2026.uni-hamburg.de/) in Hamburg, Pauline Kister and I presented our paper on [Evaluating Open-Source LLMs for Text Summarization and Named Entity Recognition in Long, Unstructured Text](https://aclanthology.org/2026.nlp4dh-1.35/)."
+
+- date: "Aug, 2026"
+  content: "🇰🇿 I taught a tutorial on **AI Against Online Harms: Fact-Checking and Hate Speech Detection** at the [AIM-CC 2026 Summer School](https://nu.edu.kz/eventsm/ai-metods-in-computational-communication-aim-cc-2026/) at **Nazarbayev University** in Astana."
+
 - date: "Jul, 2026"
   content: "🚀 After almost two years in the US, I've made it back to Germany to start a position as **Assistant Professor** at **University of Konstanz**."
 
@@ -21,6 +34,9 @@
 
 - date: "Oct, 2025"
   content: "🎯 I'll be attending the second part of the [GSO Acacemic Leadership Academy](https://gsonet.org/funding-programs/leadership-academy/?lang=en) in Heidelberg. Looking forward to reconnecting with everyone!"
+
+- date: "Aug, 2025"
+  content: "🎉 My **Junior Research Group** on **online hate** is funded by the [Baden-Württemberg Stiftung](https://www.bwstiftung.de/) with **€1.35M**. We are building a team at the University of Konstanz to study how online hate spreads, how to measure it, and how to counter it. Interested in joining? Get in touch!"
 
 - date: "Aug 1, 2025"
   content: "🎡 I presented my new paper on [Detecting Child Objectification on Social Media](https://aclanthology.org/2025.woah-1.36/) at **WOAH** @ **ACL 2025** in Vienna."
