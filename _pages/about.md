@@ -9,7 +9,7 @@ redirect_from:
 <br>
 I'm an Assistant Professor (Juniorprofessorin) at University of Konstanz.
 
-I develop computational approaches to analyze harmful content online, such as **violent language or abusive behavior**. I analyze large-scale text data with **Natural Language Processing (NLP)**, identify patterns, and combine these with **experimental studies** to see how we can connect results from language models with real-world behavior. 
+In my lab, we develop computational approaches to analyze harmful content online, such as **violent language or abusive behavior**. I analyze large-scale text data with **Natural Language Processing (NLP)**, identify patterns, and combine these with **experimental studies** to see how we can connect results from language models with real-world behavior. 
 
 My current projects focus on: 
 - **validating algorithmic harm detection with psychological assessment** (for instance, if we detect hate speech, do people actually feel bad when they read it?)
